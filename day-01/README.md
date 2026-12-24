@@ -107,7 +107,7 @@ ls -l intro.sh
 
 ---
 
-## 🧪 My Practice (fill in with your own VM results)
+## 🧪 My Practice
 
 ```bash
 mkdir ~/bash && cd ~/bash
