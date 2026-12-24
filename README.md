@@ -1,6 +1,6 @@
 # 🐚 Bash Scripting Lab
 
-A daily log of my Bash scripting practice: lessons, small exercises and real automation scripts for Linux administration.
+Learning log for Bash scripting: lessons and small exercises for Linux administration, documented as I complete them.
 
 ---
 
@@ -9,7 +9,7 @@ A daily log of my Bash scripting practice: lessons, small exercises and real aut
 * **OS:** Ubuntu (VM)
 * **Shell:** Bash
 * **Reference course:** Bash Scripting Course by Osama Sbeih (Security Jordan playlist)
-* **Daily Focus:** 30-45 minutes of hands-on scripting, documented every day.
+* **Practice focus:** 30-45 minute hands-on scripting sessions
 
 ---
 
@@ -19,13 +19,13 @@ A daily log of my Bash scripting practice: lessons, small exercises and real aut
 * 📁 [Day 01 Documentation & Labs](./day-01)
 
 ### 🗓️ Day 2: Hello World
-* 📁 Coming soon
+* 📁 Planned
 
 ### 🗓️ Day 3: Variables
-* 📁 Coming soon
+* 📁 Planned
 
 ### 🗓️ Day 4: Quotation Marks
-* 📁 Coming soon
+* 📁 Planned
 
 ### 🗓️ Day 5: Reading User Input
-* 📁 Coming soon
+* 📁 Planned
